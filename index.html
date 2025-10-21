@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho com menu de navegação -->
+    <header>
+        <nav id="navbar">
+            <div class="nav-container">
+                <h1 class="logo">Meu Portfólio</h1>
+                <ul class="nav-menu">
+                    <li><a href="#sobre" class="nav-link">Sobre Mim</a></li>
+                    <li><a href="#formacao" class="nav-link">Formação</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Sobre Mim -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <div class="sobre-content">
+                    <div class="sobre-texto">
+                        <p>Olá! Meu nome é Bruno Lica. Sou estagiario de dados apaixonado por tecnologia e sempre em busca de novos aprendizados.</p>
+                        <p>Atualmente, estou focando em me especializar em Ciencia de dados!</p>
+                        <h3>Hobbies</h3>
+                        <ul>
+                            <li>Programação e desenvolvimento de projetos</li>
+                            <li>Jogos</li>
+                            <li>Jiu jitsu</li>
+                        </ul>
+                    </div>
+                    <div class="sobre-imagem">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao" class="section">
+            <div class="container">
+                <h2>Formação</h2>
+                <div class="formacao-grid">
+                    <div class="formacao-item">
+                        <h3>Formação Acadêmica</h3>
+                        <p><strong>Engenharia de Software</strong></p>
+                        <p>UNINTER - Centro Universitário Internacional</p>
+                        <p>2024 - 2028</p>
+                    </div>
+                    <div class="portfolio-item">
+                        <h3>Certificações</h3>
+                        <ul>
+                            <li>AWS CLOUD PRACTITIONER</li>
+                            <li>MICROSOFT AZ-900    </li>
+                            <li>MICROSOFT AI-900
+
+                            </li>
+
+                            <a href="https://www.credly.com/users/brunoribeiro" class="btn">CREDLY</a>
+                        </ul>
+                    </div>
+                    <div class="formacao-item">
+                        <h3>Idiomas</h3>
+                        <ul>
+                            <li>Português - Nativo</li>
+                            <li>Inglês - Intermediário</li>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2>Portfólio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <h3>Projeto 1</h3>
+                        <p>IA de Classificação - Criada com Keras, Python e Flask.</p>
+                        <a href="https://github.com/brunolica122/cat_or_dog" class="btn">Ver Projeto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato" class="section">
+            <div class="container">
+                <h2>Contato</h2>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                        <span class="error-message" id="nome-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                        <span class="error-message" id="mensagem-error"></span>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Meu Portfólio. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de confirmação -->
+    <div id="confirmation-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Mensagem Enviada!</h3>
+            <p>Sua mensagem foi enviada com sucesso. Entrarei em contato em breve!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
